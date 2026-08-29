@@ -1,4 +1,4 @@
-# PhotoLib
+# GalleryTemplate
 
 A photo library app built with **Angular 21** (standalone components, signals, and built-in control flow).
 
