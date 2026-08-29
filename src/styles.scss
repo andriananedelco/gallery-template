@@ -1,0 +1,25 @@
+@use '@angular/material' as mat;
+
+html {
+  @include mat.theme((
+    color: (
+      theme-type: light,
+      primary: mat.$green-palette,
+      tertiary: mat.$rose-palette,
+    ),
+    typography: Roboto,
+    density: 0,
+  ));
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, sans-serif;
+}
+
+:root {
+  --app-header-bg: #7cb18c;
+  --app-accent: #7bd619;
+  --app-header-text: #9ca299 !important;
+}

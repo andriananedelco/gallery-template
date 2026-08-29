@@ -1,0 +1,17 @@
+@if (favorites().length > 0) {
+  <div class="photo-grid">
+    @for (photo of favorites(); track photo.id) {
+      <div
+        class="photo-item"
+        (click)="viewDetails(photo.id)"
+        tabindex="0">
+        <img
+          [src]="'https://picsum.photos/id/' + photo.id + '/200/300'"
+          [alt]="'Photo ' + photo.id"
+          loading="lazy">
+      </div>
+    }
+  </div>
+} @else {
+  <p class="empty-message"> No favorites saved yet.</p>
+}

@@ -1,0 +1,21 @@
+<mat-toolbar color="primary" class="app-header app-header-shadow ">
+  <div class="nav-container">
+    <a mat-button
+       class="nav-link"
+       routerLink="/"
+       routerLinkActive="active"
+       [routerLinkActiveOptions]="{exact: true}">
+      Photos
+    </a>
+    <a mat-button
+       class="nav-link"
+       routerLink="/favorites"
+       routerLinkActive="active">
+      Favorites
+    </a>
+  </div>
+</mat-toolbar>
+
+<main class="content-container">
+  <router-outlet></router-outlet>
+</main>

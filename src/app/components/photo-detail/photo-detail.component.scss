@@ -1,0 +1,43 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 16px;
+  padding: 0 12px;
+  margin-left: -12px;
+
+  mat-icon {
+    margin-right: 4px;
+  }
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+  padding: 48px;
+}
+
+.detail-view {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  gap: 16px;
+}
+
+.detail-photo {
+  display: block;
+  height: auto;
+  object-fit: contain;
+  max-width: min(1100px);
+  max-height: calc(100vh - 180px);
+}
+
+.remove-btn {
+  align-self: center;
+}

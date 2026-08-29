@@ -1,0 +1,26 @@
+<div class="container">
+
+  <a mat-button class="back-link" routerLink="/favorites">
+    <mat-icon>arrow_back</mat-icon>
+    Back to Favorites
+  </a>
+
+  @if (loading()) {
+    <div class="loader">
+      <mat-spinner diameter="40"></mat-spinner>
+    </div>
+  }
+
+  @if (!loading() && photo(); as currentPhoto) {
+    <div class="detail-view">
+      <img
+        [src]="'https://picsum.photos/id/' + currentPhoto.id + '/800/600'"
+        [alt]="'Photo ' + currentPhoto.id"
+        class="detail-photo">
+      <button mat-raised-button color="warn" class="remove-btn" (click)="removeFromFavorites()">
+        Remove from favorites
+      </button>
+    </div>
+  }
+
+</div>

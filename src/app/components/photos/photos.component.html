@@ -1,0 +1,23 @@
+<div class="photo-grid">
+  @for (photo of photos(); track photo.id) {
+    <div
+      class="photo-item"
+      (click)="addToFavorites(photo)"
+      tabindex="0">
+      <img
+        [src]="'https://picsum.photos/id/' + photo.id + '/200/300'"
+        [alt]="'Photo ' + photo.id"
+        loading="lazy">
+      <div class="favorite-overlay" [class.is-favorite]="photoService.isFavorite(photo.id)">
+        <mat-icon>{{ photoService.isFavorite(photo.id) ? 'favorite' : 'favorite_border' }}</mat-icon>
+      </div>
+    </div>
+  }
+</div>
+
+<div class="sentinel" appIntersectionObserver (intersect)="onIntersect()">
+  @if (loading()) {
+    <mat-spinner diameter="40"></mat-spinner>
+    <span>Loading...</span>
+  }
+</div>
